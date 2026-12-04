@@ -1,3 +1,7 @@
 .venv/
 __pycache__/
-chroma_db/
+index.log
+index_hadith.log
+nohup.out
+.ipynb_checkpoints/
+__pycache__/

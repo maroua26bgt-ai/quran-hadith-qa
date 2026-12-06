@@ -12,7 +12,6 @@
 3. Run: normalization functions cell, then the cell defining corpus/client/model, then the search and router cell, then the question loop.
    Do NOT re-run the indexing cell (it takes hours). The first run downloads BGE-M3 (about 2.3 GB).
 4. Per-collection refusal thresholds
-5.
 
 Ollama (Llama 3) with citation and refusal prompt
 

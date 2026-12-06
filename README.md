@@ -12,8 +12,7 @@
 3. Run: normalization functions cell, then the cell defining corpus/client/model, then the search and router cell, then the question loop.
    Do NOT re-run the indexing cell (it takes hours). The first run downloads BGE-M3 (about 2.3 GB).
 4. Per-collection refusal thresholds
-
-Ollama (Llama 3) with citation and refusal prompt
+5.  Ollama (Llama 3) with citation and refusal prompt
 
 ## Known issues
 - Hadith numbers are the dataset's own, not the standard Sunnah.com numbers.

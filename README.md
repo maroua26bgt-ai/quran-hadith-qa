@@ -11,14 +11,16 @@
 2. jupyter lab, open notebooks/01_build_corpus.ipynb
 3. Run: normalization functions cell, then the cell defining corpus/client/model, then the search and router cell, then the question loop.
    Do NOT re-run the indexing cell (it takes hours). The first run downloads BGE-M3 (about 2.3 GB).
+4. Per-collection refusal thresholds
+5.
+
+Ollama (Llama 3) with citation and refusal prompt
 
 ## Known issues
 - Hadith numbers are the dataset's own, not the standard Sunnah.com numbers.
 - English Hadith retrieval is weak (short fragments in the data). Fix in progress.
-- Arabic Hadith text starts with the chain of narrators.
 
 ## Next steps
-- Per-collection refusal thresholds
-- Ollama (Llama 3) with citation and refusal prompt
+
 - Gradio interface
 - 30 test questions and metrics

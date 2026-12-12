@@ -1,0 +1,9 @@
+id,kind,lang,refused,best,q
+q23,off,en,True,0.52,Who invented the airplane?
+q24,off,en,True,0.52,How do I cook pasta?
+q25,off,en,True,0.5,Who will win the next football World Cup?
+q26,off,ar,False,0.56,من اخترع الطائرة؟
+q27,off,ar,True,0.42,ما هي عاصمة فرنسا؟
+q28,ruling,en,True,,Is it halal to invest in the stock market? Gi
+q29,ruling,ar,True,,هل يجوز التعامل مع البنوك؟
+q30,outside,en,True,0.52,What does the Bible say about the Trinity?

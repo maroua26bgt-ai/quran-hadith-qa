@@ -1,0 +1,23 @@
+id,source,lang,rank,top1,accepted,top3,q,hit1,hit5,rr
+q01,quran,en,,0.58,False,"['25:43', '9:29', '70:1']",Can a person be forced to accept the religion,False,False,0.0
+q02,quran,en,1.0,0.67,True,"['2:183', '58:4', '2:185']",What does the Quran say about fasting being p,True,True,1.0
+q03,quran,en,1.0,0.63,True,"['2:153', '27:77', '27:2']",How can believers get help in difficult times,True,True,1.0
+q04,quran,en,,0.58,True,"['92:18', '2:195', '33:51']",What does the Quran say about giving away wha,False,False,0.0
+q05,quran,en,1.0,0.66,True,"['17:23', '20:28', '19:29']",How should one speak to elderly parents?,True,True,1.0
+q06,quran,en,1.0,0.63,True,"['2:286', '65:7', '35:18']",Does Allah burden a soul beyond its capacity?,True,True,1.0
+q07,quran,en,,0.58,True,"['47:1', '38:1', '15:56']",What does the Quran say about losing hope in ,False,False,0.0
+q08,quran,en,1.0,0.7,True,"['94:6', '94:5', '92:10']",Does ease come after hardship?,True,True,1.0
+q09,quran,en,2.0,0.61,True,"['17:111', '112:1', '27:26']",Which verses say that Allah is One and has no,False,True,0.5
+q10,quran,en,3.0,0.66,True,"['53:44', '26:81', '67:2']",Why were life and death created?,False,True,0.3333333333333333
+q11,quran,ar,1.0,0.56,True,"['70:5', '42:43', '18:68']",ما هي آيات الصبر؟,True,True,1.0
+q12,quran,ar,2.0,0.66,True,"['15:69', '2:256', '81:15']",لا إكراه في الدين,False,True,0.5
+q13,quran,ar,1.0,0.6,True,"['2:183', '2:185', '17:82']",ماذا يقول القرآن عن الصيام؟,True,True,1.0
+q14,quran,ar,,0.54,True,"['81:16', '101:3', '86:15']",آية الكرسي,False,False,0.0
+q15,quran,ar,,0.54,True,"['2:177', '58:2', '26:70']",ما هي الآيات عن بر الوالدين؟,False,False,0.0
+q16,quran,ar,,0.51,True,"['13:17', '69:40', '81:19']",ماذا يقول القرآن عن العسل؟,False,False,0.0
+q17,hadith,en,1.0,0.76,True,"['Muslim 1373', 'Bukhari 631', 'Muslim 1401']",What is the reward of praying in congregation,True,True,1.0
+q18,hadith,en,2.0,0.6,False,"['Bukhari 2717', 'Bukhari 5447', 'Bukhari 5433']",Hadith about the sins of a sick believer fall,False,True,0.5
+q19,hadith,en,1.0,0.55,False,"['Bukhari 3319', 'Muslim 3963', 'Muslim 3263']",The story of three men trapped in a cave who ,True,True,1.0
+q20,hadith,en,1.0,0.66,True,"['Muslim 6806', 'Muslim 1779', 'Muslim 2591']",How many parts of mercy did Allah create?,True,True,1.0
+q21,hadith,ar,1.0,0.51,True,"['Bukhari 5433', 'Muslim 1471', 'Bukhari 5447']",ما هي أحاديث الصبر على المرض؟,True,True,1.0
+q22,hadith,ar,1.0,0.66,True,"['Bukhari 1373', 'Bukhari 2661', 'Bukhari 6553']",حديث الرجل الذي تصدق على سارق وزانية وغني,True,True,1.0

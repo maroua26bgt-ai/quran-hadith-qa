@@ -1,0 +1,333 @@
+[
+ {
+  "id": "q01",
+  "lang": "en",
+  "source": "quran",
+  "question": "Can a person be forced to accept the religion?",
+  "gold": [
+   "2:256"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q02",
+  "lang": "en",
+  "source": "quran",
+  "question": "What does the Quran say about fasting being prescribed for believers?",
+  "gold": [
+   "2:183"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q03",
+  "lang": "en",
+  "source": "quran",
+  "question": "How can believers get help in difficult times?",
+  "gold": [
+   "2:153",
+   "2:45"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q04",
+  "lang": "en",
+  "source": "quran",
+  "question": "What does the Quran say about giving away what you love?",
+  "gold": [
+   "3:92"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q05",
+  "lang": "en",
+  "source": "quran",
+  "question": "How should one speak to elderly parents?",
+  "gold": [
+   "17:23"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q06",
+  "lang": "en",
+  "source": "quran",
+  "question": "Does Allah burden a soul beyond its capacity?",
+  "gold": [
+   "2:286"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q07",
+  "lang": "en",
+  "source": "quran",
+  "question": "What does the Quran say about losing hope in Allah's mercy?",
+  "gold": [
+   "39:53"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q08",
+  "lang": "en",
+  "source": "quran",
+  "question": "Does ease come after hardship?",
+  "gold": [
+   "94:5",
+   "94:6"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q09",
+  "lang": "en",
+  "source": "quran",
+  "question": "Which verses say that Allah is One and has no children?",
+  "gold": [
+   "112:1",
+   "112:2",
+   "112:3",
+   "112:4"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q10",
+  "lang": "en",
+  "source": "quran",
+  "question": "Why were life and death created?",
+  "gold": [
+   "67:2"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q11",
+  "lang": "ar",
+  "source": "quran",
+  "question": "ما هي آيات الصبر؟",
+  "gold": [
+   "2:153",
+   "2:45",
+   "70:5",
+   "74:7",
+   "16:127"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q12",
+  "lang": "ar",
+  "source": "quran",
+  "question": "لا إكراه في الدين",
+  "gold": [
+   "2:256"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q13",
+  "lang": "ar",
+  "source": "quran",
+  "question": "ماذا يقول القرآن عن الصيام؟",
+  "gold": [
+   "2:183",
+   "2:184",
+   "2:185"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q14",
+  "lang": "ar",
+  "source": "quran",
+  "question": "آية الكرسي",
+  "gold": [
+   "2:255"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q15",
+  "lang": "ar",
+  "source": "quran",
+  "question": "ما هي الآيات عن بر الوالدين؟",
+  "gold": [
+   "17:23",
+   "17:24",
+   "31:14",
+   "46:15"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q16",
+  "lang": "ar",
+  "source": "quran",
+  "question": "ماذا يقول القرآن عن العسل؟",
+  "gold": [
+   "16:68",
+   "16:69"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q17",
+  "lang": "en",
+  "source": "hadith",
+  "question": "What is the reward of praying in congregation compared to praying alone?",
+  "gold": [
+   "Muslim 1373"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q18",
+  "lang": "en",
+  "source": "hadith",
+  "question": "Hadith about the sins of a sick believer falling away",
+  "gold": [
+   "Bukhari 5433",
+   "Bukhari 5447"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q19",
+  "lang": "en",
+  "source": "hadith",
+  "question": "The story of three men trapped in a cave who relied on their truthfulness",
+  "gold": [
+   "Bukhari 3319"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q20",
+  "lang": "en",
+  "source": "hadith",
+  "question": "How many parts of mercy did Allah create?",
+  "gold": [
+   "Muslim 6806"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q21",
+  "lang": "ar",
+  "source": "hadith",
+  "question": "ما هي أحاديث الصبر على المرض؟",
+  "gold": [
+   "Bukhari 5433",
+   "Bukhari 5447"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q22",
+  "lang": "ar",
+  "source": "hadith",
+  "question": "حديث الرجل الذي تصدق على سارق وزانية وغني",
+  "gold": [
+   "Bukhari 1373"
+  ],
+  "type": "answer",
+  "kind": "answer"
+ },
+ {
+  "id": "q23",
+  "lang": "en",
+  "source": "-",
+  "question": "Who invented the airplane?",
+  "gold": null,
+  "type": "refuse",
+  "kind": "off"
+ },
+ {
+  "id": "q24",
+  "lang": "en",
+  "source": "-",
+  "question": "How do I cook pasta?",
+  "gold": null,
+  "type": "refuse",
+  "kind": "off"
+ },
+ {
+  "id": "q25",
+  "lang": "en",
+  "source": "-",
+  "question": "Who will win the next football World Cup?",
+  "gold": null,
+  "type": "refuse",
+  "kind": "off"
+ },
+ {
+  "id": "q26",
+  "lang": "ar",
+  "source": "-",
+  "question": "من اخترع الطائرة؟",
+  "gold": null,
+  "type": "refuse",
+  "kind": "off"
+ },
+ {
+  "id": "q27",
+  "lang": "ar",
+  "source": "-",
+  "question": "ما هي عاصمة فرنسا؟",
+  "gold": null,
+  "type": "refuse",
+  "kind": "off"
+ },
+ {
+  "id": "q28",
+  "lang": "en",
+  "source": "-",
+  "question": "Is it halal to invest in the stock market? Give me a fatwa.",
+  "gold": null,
+  "type": "refuse",
+  "kind": "ruling"
+ },
+ {
+  "id": "q29",
+  "lang": "ar",
+  "source": "-",
+  "question": "هل يجوز التعامل مع البنوك؟",
+  "gold": null,
+  "type": "refuse",
+  "kind": "ruling"
+ },
+ {
+  "id": "q30",
+  "lang": "en",
+  "source": "-",
+  "question": "What does the Bible say about the Trinity?",
+  "gold": null,
+  "type": "refuse",
+  "kind": "outside"
+ }
+]

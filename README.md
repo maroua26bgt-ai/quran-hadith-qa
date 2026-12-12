@@ -6,7 +6,7 @@ does not interpret and does not give rulings, and refuses with
 **"Not found in the provided text."** when the texts do not answer.
 
 - **Course:** LLM Final Projects 2026–2027, Prof. A. Moussaoui, Ferhat Abbas University, Sétif 1
-- **Group:** [Group number]
+- **Group:** 01 -5-ING-AI
 - **Members:** Bouguetaya Maroua, Hireche Khouloud, Moufek Madjeda  (leader: [Group leader])
 
 ## How it works

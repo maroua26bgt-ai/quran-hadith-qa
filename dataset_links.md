@@ -11,9 +11,6 @@ Download commands are in `README.md`.
 | Sahih Muslim | hadith-json (A7med3bdulBaset) | https://raw.githubusercontent.com/A7med3bdulBaset/hadith-json/main/db/by_book/the_9_books/muslim.json |
 
 
-Used to check the Hadith numbers: https://sunnah.com (the dataset's own numbering
-differs from the official numbering, see README.md, "Known limitation").
-
 
 Built from these files (by `notebooks/01_build_corpus.ipynb`): `corpus.json`
 (7,236 records) and `corpus_norm.json`. Both are rebuilt, not committed.

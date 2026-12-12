@@ -5,7 +5,7 @@ It returns the exact verses or Hadiths that answer a question, with their refere
 does not interpret and does not give rulings, and refuses with
 **"Not found in the provided text."** when the texts do not answer.
 
-- **Course:** LLM Final Projects 2026–2027, Prof. A. Moussaoui, Ferhat Abbas University, Sétif 1
+- **Course:** Generative AI 2026–2027, Prof. A. Moussaoui, Ferhat Abbas University, Sétif 1
 - **Group:** 01 -5-ING-AI
 - **Members:** Bouguetaya Maroua, Hireche Khouloud, Moufek Madjeda  (leader: [Group leader])
 

@@ -13,7 +13,6 @@ Download commands are in `README.md`.
 Used to check the Hadith numbers: https://sunnah.com (the dataset's own numbering
 differs from the official numbering, see README.md, "Known limitation").
 
-Download date: [fill in].
 
 Built from these files (by `notebooks/01_build_corpus.ipynb`): `corpus.json`
 (7,236 records) and `corpus_norm.json`. Both are rebuilt, not committed.

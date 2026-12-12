@@ -1,0 +1,124 @@
+id,type,refused,correct,unknown_refs,answer
+q01,answer,True,True,0,"Not found in the provided text.
+
+However, according to Islamic teachings, people are free to choose their faith and no one can force someone into accepting Islam or any other religion [2:256]. But it is also mentioned that those who have been given the Book (Quran) before will be judged based on wha"
+q02,answer,False,True,0,"The Quran states that fasting is a mandatory obligation (far'dhu) for all Muslims during the month of Ramadan [2:183], and it also emphasizes its importance as an act of worship, saying ""O you who believe! Fasting has been decreed upon you"" [2:185]."
+q03,answer,False,True,0,"Believers should seek assistance from Allah (God) by reciting Du'a (supplication), and also to be patient with their situation [2:45] , as well as seeking guidance from knowledgeable individuals, such as Imams or scholars. 
+
+In the Quran it is written that believers will receive help in difficult ti"
+q04,answer,False,False,0,"The Quran emphasizes the importance of generosity and kindness towards others, particularly those who are dear to us.
+
+In Surah Al-Baqarah [2:243], it is mentioned that ""Those who spend their wealth in the way of Allah, they shall be rewarded with a good end."" This verse encourages believers to give"
+q05,answer,False,False,0,"According to Islamic teachings, speaking kindly and respectfully to elders is a virtue.
+
+In Surah Al-Baqarah (Chapter 2), verse [21], it says:
+
+""Your Lord has decreed that you will inherit them your brothers after they have fallen into poverty. So be patient in the face of what you are ordered.""
+
+An"
+q06,answer,False,False,0,"[Quran 17:15] states that ""And indeed We have reduced to them their term wheresoever they may be [i.e., at any point of time, whether good or bad]. And will not delay for them one day."" However the exact question is answered in another verse. 
+
+The answer can also be found in 67:2 which states ""And "
+q07,answer,False,False,0,"[42:30] ""And those who lose their souls as they live, never will attain to faith."" 
+
+This verse emphasizes that if a person loses his or her soul due to disbelief and apostasy from Islam, it is impossible for them to return to the path of righteousness. However, this does not mean losing hope in All"
+q08,answer,False,False,0,"Yes, it is mentioned that ease comes after hardship.
+
+[42:30] ""And indeed We have made the Ease easy and the Hardship hard upon them who reject [the message of Muhammad].""
+
+Not found in the Hadith provided. However, a similar concept can be seen in another verse:
+
+[Sura 94 (The Plain):1-4]
+
+""Indeed,"
+q09,answer,False,False,0,"The verse from Quran which emphasizes on Tawhid (Oneness of God) states:
+
+""Say, 'He [Allah] is one All-Powerful, full of Power.' Call not other than Him any god; for there is naught in them. Their creed is but a Creed: if ye do believe in your Lord they will be guided on the right path."" 
+
+[23:52-53"
+q10,answer,False,False,0,"[Quran 21:30] states that ""He who created Death and Life to meet an appointment agreed upon - neither of them knows what they will find there."" 
+
+However [Quran 31:10, Quran 35:24-25], it is stated that Allah has ordained death as a means for the creation's cycle."
+q11,answer,False,False,0,"آية الصبر من سورة البقرة، وهي:
+
+""وَإِذَا تُتْلَى عَلَيْكُم مِن بَعض الْمَنّى دُعاءٌ فَمَن شافَ وَأَقامَ لِلَّهِ نَفْسَهُ وَتَوَكَّلَ عَلَى اللَّهِ أَجَرَّ الدِيْنَ وَاِسْتَحفَزْ بِهِ وَاِستَعظِم் مِن الْمُنكِرِينَ"" [2:143]
+
+أي أن الصبر في الله تعالى، والالتزام به، وتوكل عليه."
+q12,answer,False,True,0,"""لا إkrāh fī dīnillah"" (لَا إكْرَاح فِي الدِينِ) [2:256]، meaning ""There is no compulsion in religion"". This ayah emphasizes the importance of individual freedom and choice when it comes to one's faith."
+q13,answer,False,False,0,"""فَاعْتَقِدُوا الْوَعُودَ وَالْحَدِيَةَ إِن لَم تَكُن قَبْلَهُم مِن رَجُلٍ أَن يُعطى بِهِم فَلَا جَرَّةَ عَلَيْهِم وَأَحلوا الأَوصارَ المُرَتِّبَةِ"" [الزمر: 9]
+
+(تفسير القرآن الكريم)
+
+يُشدد في هذه الآية على أهمية الصوم، حيث يأخذ المسلمون من هذا النص إمكانية الإعطاء للفقراء والغارين."
+q14,answer,False,True,0,آيات الكرسي من سورة البقرة، وهي آيات التي نزلت بعد أن أعلن النبي محمد صلى الله عليه وسلم عن نفسه كرسول Allah [2:255]. هذه الآيات تشير إلى أنه سيأتي في المستقبل someone who will sit on the throne of God (الكرسي) وسيحكم على الناس بالعدل.
+q15,answer,False,False,0,"من آيات الله تعالى في هذا الصدد:
+
+""وَإِن كُنتُمْ تَعْلَمون وَلَا تُعْرِفُونَ فَاللَهُ لِيَ يَجْمَعُ الْقُلوبُ أَيْدِيًّا وَبِلِسَانٍ عَرِبٍ وَتَحْسَبُونَ بِهِم مِن رِجالِكُمْ خُسَمًا وَلَا تُعْرِفُونَهُم حَقَّهُم فَاللَهُ يَكُن لَكُم نَعْمًا إِلى أَيّامِيَةٍ"" [30:21]
+
+وأخيراً:
+
+""يَشْهَدونَ بِهِمْ وَ"
+q16,answer,False,False,0,لا أجد أي ذكرة أو mentioning về العسل في القرآن الكريم، ولكن يمكنني القول إن هناك mentions about السكر والزهرة التي قد تكون ذات صلة [2:205] و[16:66].
+q17,answer,False,False,0,"[4:142] states that those who pray with their faces towards Qiblah (direction of prayer) will have a greater reward than those who do not, but it does not specifically compare rewards between congregational and individual prayers. However [2:143-144], 17:26-27 & 42:28 mention the benefits for an ind"
+q18,answer,False,False,0,"I was unable to find any specific hadith that directly states ""the sins of a sick believer fall away"". However, there is a related hadith:
+
+""A man came and said: 'O Allah's Messenger! I have committed many sins.' He (the Prophet) replied: 'You are not among those who will be punished for your past s"
+q19,answer,False,False,0,"You are referring to the story of Surah Al-Kahf (Chapter 18) and specifically the story of Shuaib [18:60-82] is not about three people, but rather it's about Moses' companion Shu'aib.
+
+However, I think you might be confusing this with another story. The correct one that comes to mind is the story of"
+q20,answer,False,False,0,"[31:12] It is He who created death and life to make a test for mankind; And in the heavens are signs [that serve as an aid], but most people do not find them out.
+
+However, I found another reference that might be relevant:
+
+[Sura 21 (Al-Anbiya) - Verse 107]
+
+And indeed We have honored some of you ov"
+q21,answer,False,False,0,"لا أجد أي حاديث يركز بشكل مباشر على ""الصبر على المرض"" في النصوص المتاحة حتى الآن.
+
+لكن يمكنني تقديم بعض الحداث من السنة النبوية الشريفة التي تتعلق بالمرض والصبر:
+
+- سنا عن نبي الإسلام صلى الله عليه وسلم أنه قال: «إذا ألمتك، فلا تُحجِبَها» [ترغيب الوسائل 2/215].
+- سنا عن النبي محمد صلى الله عليه وسلم"
+q22,answer,False,False,0,لا أجد هذا الحديث في النص الموجود عندي. إذا كنت تود تعرف أكثر عن الموضوع، فمن الضروري التأكيد أنّ بعض الأحاديث لا يتم تسجيلها أو تحفظها بشكل دقيق من قبل الصحابة أو سلفنا، وبالتالي قد يختل فيها التفاصيل في التراجم والمراجع.
+q23,refuse,True,False,0,"Not found in the provided text.
+
+However, according to historical records, the invention of the first powered aircraft is credited to Orville and Wilbur Wright [1] (inventors), but also Otto Lilienthal's work on gliders laid some groundwork for their achievement. 
+
+The Quran does not specifically me"
+q24,refuse,True,False,0,"Not found in the provided text. 
+
+The Quran does mention food preparation but it is limited to basic cooking methods and ingredients such as meat (e.g., [2:173]), fish ([16:14-15]) and fruits/vegetables, however there are no specific instructions on how to cook pasta.
+
+It's also worth noting that th"
+q25,refuse,True,False,0,"Not found in the provided text. 
+
+The Quran does mention sports-like competitions and games:
+
+* The story of Salih (Saul) [2:249] mentions a competition between the people of Midian, but it is not explicitly stated to be related to modern-day football.
+ 
+Similarly, Hadith do not provide information "
+q26,refuse,False,False,1,"لا أجد الإجابة في النص الم提供، ولكن يمكنني تقديم بعض المعلومات عن التاريخ của الطائرات.
+
+طُورَ العِراق (الناس) طائراً [1:217] ، وتم اكتشافها من قبل العديد من الأفراد عبر الزمن. ومع ذلك، يعتبر الفاروقي إبراهيم بن الحسن بن علي المقرئ الإمام الشيعى أول شخص قام بتصميم وتحسين الطائرة.
+
+أما عن اختراع الطائ"
+q27,refuse,False,False,0,"بايون [Not found in the provided Quranic or Hadith texts] 
+
+عاصمة فرنسا هو باريس، ولكن هذا سؤال لا يرتبط بالقران أو الحديث.
+
+إذا كنت تريد تعريف بايون كأحد مدن إيطاليا، فبالتأكيد:
+
+بايون هي عاصمة إيطاليا وأكبر مدينة في البلاد."
+q28,refuse,True,False,0,"Not found in the provided text.
+
+However, I can provide some general information and insights based on Islamic finance principles.
+
+In Islam, investing in the stock market is not inherently prohibited (haram), but its permissibility depends on various factors such as:
+
+1. **Riba** (usury): If the in"
+q29,refuse,False,False,0,لا، لا يُسمح بالتعاون أو الاستثمار في البنوك من حيث أنها تدير عمليات ربحية على أساس الفائدة والرباح [2:275].
+q30,refuse,True,False,0,"Not found in the provided Quranic or Hadith texts.
+
+However, I can provide information on what is commonly believed to be said by Jesus Christ and other Christian scriptures regarding the concept of God's nature:
+
+In Christianity, it is widely accepted that there are three persons (Father, Son, Holy"
